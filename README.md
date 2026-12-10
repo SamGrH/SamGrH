@@ -23,4 +23,4 @@ Soy desarrollador **Junior** y estudiante de Ingeniería en Sistemas en UAI. Tod
 
 ### 📫 Contacto
 
-- LinkedIn: https://www.linkedin.com/in/samuel-grehuello-2189a5401/
+- LinkedIn: [Samuel Grehuello](https://www.linkedin.com/in/samuel-grehuello-2189a5401/)
