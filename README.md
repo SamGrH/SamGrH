@@ -1,16 +1,26 @@
-## Hi there 👋
+### Hola, soy Samu 👋
 
-<!--
-**SamGrH/SamGrH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy desarrollador **Junior** y estudiante de Ingeniería en Sistemas en UAI. Todavía tengo mucho por aprender, pero me gusta entender cómo funcionan las cosas por dentro, escribir código prolijo y meterle mano a proyectos reales desde cero.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Stack & Herramientas
+
+- **Backend / Core:** C# (.NET), Entity Framework Core, Clean Architecture, WinForms
+- **Scripting & Automatización:** Python, Bash
+- **Bases de datos:** SQL Server / SQLite
+- **Infra & Otros:** Linux (self-hosting / homelab), Git, systemd, Tailscale
+
+---
+
+### 🚀 En qué ando ahora
+
+- Practicando arquitectura y buenas prácticas en **.NET** (como mi [Expense Tracker](https://github.com/SamGrH/Expense-Tracker) con Clean Architecture + EF Core).
+- Manteniendo y automatizando servicios en mi **homelab Linux** con Python y bash.
+- Buscando seguir creciendo y sumar experiencia en proyectos reales.
+
+---
+
+### 📫 Contacto
+
+- LinkedIn: https://www.linkedin.com/in/samuel-grehuello-2189a5401/
